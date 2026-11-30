@@ -12,7 +12,7 @@ For the full list of settings and their values, see
 from pathlib import Path
 from decouple import config
 
-# Build paths inside the project like this: BASE_DIR / 'subdir'.
+# Build paths inside the project like this: BASE_DIR / 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
 
