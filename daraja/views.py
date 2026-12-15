@@ -10,7 +10,6 @@ def trigger(request):
     cl = MpesaClient() # type: ignore
     phone_number = '0705201338'
     amount = 1
-    
     account_reference = 'test123'
     transaction_desc = 'chapo beans'
     callback_url = 'https://blessed-probably-marmoset.ngrok-free.app/callback'
