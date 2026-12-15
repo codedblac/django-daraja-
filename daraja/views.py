@@ -4,7 +4,7 @@ from django.shortcuts import render
 from django_daraja.mpesa.core import MpesaClient
 from django.views.decorators.csrf import csrf_exempt
 
-# Create your views here.
+# Create your views here
 
 def trigger(request):
     cl = MpesaClient() # type: ignore
