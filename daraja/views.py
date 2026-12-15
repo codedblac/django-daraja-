@@ -12,6 +12,7 @@ def trigger(request):
     amount = 1
     
     account_reference = 'test123'
+    
     transaction_desc = 'chapo beans'
     callback_url = 'https://blessed-probably-marmoset.ngrok-free.app/callback'
     response = cl.stk_push(phone_number, amount, account_reference, transaction_desc, callback_url)
